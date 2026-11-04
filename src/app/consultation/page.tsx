@@ -22,10 +22,6 @@ export default function ConsultationPage() {
           <div className="flex flex-wrap justify-center gap-8 text-sm text-gray-600 mb-8">
             <div className="flex items-center">
               <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
-              25+ Years Experience
-            </div>
-            <div className="flex items-center">
-              <span className="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
               25+ Years of Excellence
             </div>
             <div className="flex items-center">
@@ -109,7 +105,7 @@ export default function ConsultationPage() {
                 Do you work with businesses outside Gujarat?
               </summary>
               <p className="mt-3 text-gray-600 text-sm">
-                While we're based in Ahmedabad and Gandhinagar, we work with businesses across India.
+                While we're based in Gandhinagar, Gujarat, we work with businesses across India.
                 Many of our consultations and projects are conducted remotely.
               </p>
             </details>

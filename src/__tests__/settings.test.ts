@@ -69,7 +69,7 @@ describe('Settings Library', () => {
 
       expect(settings.brand.companyName).toBe('Dhīmahi Technolabs');
       expect(settings.contact.primaryEmail).toBe('hello@dhimahitechnolabs.com');
-      expect(settings.location.primaryLocation).toBe('Ahmedabad & Gandhinagar');
+      expect(settings.location.primaryLocation).toBe('Gujarat, India');
     });
 
     it('should use fallback settings when YAML parsing fails', () => {

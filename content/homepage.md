@@ -6,7 +6,7 @@
 Transform Your Business with AI
 
 ### Subheadline
-**Dhīmahi Technolabs** helps SMEs in Ahmedabad & Gandhinagar grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.
+**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.
 
 ### Trust Badge
 Gujarat's Preferred IT Partner
@@ -37,7 +37,7 @@ Gujarat's Preferred IT Partner
 Our Services
 
 ### Subtitle
-Helping SMEs in Ahmedabad & Gandhinagar grow with AI, digital marketing, and smart IT strategy.
+Helping SMEs across India grow with AI, digital marketing, and smart IT strategy.
 
 ### Services Overview
 *Services are dynamically loaded from the services content files*
@@ -54,8 +54,8 @@ With 25+ years of IT expertise, we help SMEs take smarter digital steps — prac
 1. **👨‍💼 25+ Years of Experience**
    Deep expertise in IT, digital marketing, and AI — guiding SMEs with proven strategies, not experiments.
 
-2. **📍 Local Focus**
-   We understand the needs of Ahmedabad & Gandhinagar businesses and provide solutions tailored to your market.
+2. **🌐 India-Wide Expertise**
+   With 25+ years of experience, we bring proven IT strategies to SMEs across India — practical solutions built for real business challenges.
 
 3. **💡 Practical & Affordable**
    No enterprise complexity — just straightforward, cost-effective IT and digital solutions that deliver ROI.

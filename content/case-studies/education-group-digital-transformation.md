@@ -8,7 +8,7 @@ client:
   name: Vidya Education Group
   industry: Education
   size: 300-500 employees
-  location: 'Ahmedabad & Gandhinagar, Gujarat'
+  location: 'Gujarat, India'
 projectType: Application Portfolio Rationalisation & EdTech Strategy
 duration: 5 weeks
 teamSize: 3

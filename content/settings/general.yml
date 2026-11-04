@@ -1,5 +1,5 @@
 siteTitle: "Dhīmahi Technolabs - AI Automation & Digital Marketing for SMEs"
-siteDescription: "From Digital Chaos to Business Clarity. We Turn Technology Into Your Growth Engine. Serving Ahmedabad & Gandhinagar businesses with 25+ years of expertise."
+siteDescription: "From Digital Chaos to Business Clarity. We Turn Technology Into Your Growth Engine. Serving businesses across Gujarat and India with 25+ years of expertise."
 
 # Brand Information
 brand:
@@ -7,17 +7,15 @@ brand:
   tagline: "Future-Ready IT Solutions"
   description: "Transform your SME with AI automation, digital marketing, and smart IT strategy. From Digital Chaos to Business Clarity. We Turn Technology Into Your Growth Engine."
   shortDescription: "Transform your SME with AI automation, digital marketing, and smart IT strategy."
-  mission: "To empower small and medium businesses in Ahmedabad & Gandhinagar and beyond with practical, affordable, and future-ready technology solutions that drive real business growth."
+  mission: "To empower small and medium businesses across India and beyond with practical, affordable, and future-ready technology solutions that drive real business growth."
   vision: "To be Gujarat's most trusted IT consultancy, known for transforming SMEs into digitally empowered, future-ready businesses that compete confidently in the modern marketplace."
   trustBadge: "Gujarat's Preferred IT Partner"
   yearsOfExperience: 25
 
 # Location Information
 location:
-  primaryLocation: "Ahmedabad & Gandhinagar"
+  primaryLocation: "Gujarat, India"
   serviceAreas:
-    - "Ahmedabad"
-    - "Gandhinagar"
     - "Gujarat"
     - "India"
   fullAddress: |

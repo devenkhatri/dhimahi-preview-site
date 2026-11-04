@@ -147,7 +147,7 @@ function generateStructuredData() {
       "url": baseUrl,
       "logo": `${baseUrl}/favicon.ico`,
       "description": "Leading IT consulting and digital transformation company helping SMEs in Gujarat with AI solutions, digital marketing, and business automation",
-      "areaServed": ["Ahmedabad", "Gandhinagar", "Gujarat", "India"],
+      "areaServed": ["Gujarat", "India"],
       "serviceArea": {
         "@type": "GeoCircle",
         "geoMidpoint": {

@@ -119,7 +119,7 @@ export function getHomepageContent(): HomepageContent {
   return {
     hero: {
       mainHeadline: "Transform Your Business with AI",
-      subheadline: "**Dhīmahi Technolabs** helps SMEs in Ahmedabad & Gandhinagar grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.",
+      subheadline: "**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.",
       trustBadge: "Gujarat's Preferred IT Partner",
       statistics: [
         { value: 25, suffix: "+", label: "Years Experience" },
@@ -144,7 +144,7 @@ export function getHomepageContent(): HomepageContent {
     },
     services: {
       title: "Our Services",
-      subtitle: "Helping SMEs in Ahmedabad & Gandhinagar grow with AI, digital marketing, and smart IT strategy."
+      subtitle: "Helping SMEs across India grow with AI, digital marketing, and smart IT strategy."
     },
     whyChooseUs: {
       title: "Why Choose Dhīmahi Technolabs?",
@@ -157,8 +157,8 @@ export function getHomepageContent(): HomepageContent {
         },
         {
           icon: "📍",
-          title: "Local Focus",
-          description: "We understand the needs of Ahmedabad & Gandhinagar businesses and provide solutions tailored to your market."
+          title: "India-Wide Expertise",
+          description: "With 25+ years of experience, we bring proven IT strategies to SMEs across India — practical solutions built for real business challenges."
         },
         {
           icon: "💡",
@@ -216,7 +216,7 @@ export function getAboutContent(): AboutContent {
     subtitle: "Making technology accessible to SMEs across Gujarat for over 25 years. We bridge the gap between traditional business values and modern digital solutions.",
     mission: {
       title: "Our Mission",
-      description: "To empower small and medium businesses in Ahmedabad & Gandhinagar and beyond with practical, affordable, and future-ready technology solutions that drive real business growth.",
+      description: "To empower small and medium businesses across India and beyond with practical, affordable, and future-ready technology solutions that drive real business growth.",
       vision: "To be Gujarat's most trusted IT consultancy, known for transforming SMEs into digitally empowered, future-ready businesses that compete confidently in the modern marketplace."
     },
     values: [

@@ -140,7 +140,7 @@ export function getDefaultMeta() {
     },
     services: {
       title: `Services - ${companyName} | AI, Digital Marketing & Application Portfolio Rationalisation`,
-      description: "Professional IT services for SMEs: AI automation, digital marketing, web development, and business consulting. Serving Ahmedabad, Gandhinagar, and Gujarat.",
+      description: "Professional IT services for SMEs: AI automation, digital marketing, web development, and business consulting. Serving businesses across Gujarat and India.",
       path: "/services",
       keywords: [
         "IT services Gujarat",

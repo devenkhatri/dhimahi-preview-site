@@ -105,7 +105,7 @@ export default function RootLayout({
               "address": {
                 "@type": "PostalAddress",
                 "streetAddress": settings.location.fullAddress,
-                "addressLocality": settings.location.serviceAreas?.[0] || "Ahmedabad",
+                "addressLocality": settings.location.serviceAreas?.[0] || "Gandhinagar",
                 "addressRegion": settings.location.serviceAreas?.find(area => area.toLowerCase().includes('gujarat')) || "Gujarat",
                 "addressCountry": "IN"
               },
@@ -122,9 +122,8 @@ export default function RootLayout({
                 "@type": area.toLowerCase().includes('gujarat') ? "State" : "City",
                 "name": area
               })) || [
-                  { "@type": "City", "name": "Ahmedabad" },
-                  { "@type": "City", "name": "Gandhinagar" },
-                  { "@type": "State", "name": "Gujarat" }
+                  { "@type": "State", "name": "Gujarat" },
+                  { "@type": "Country", "name": "India" }
                 ],
               "serviceArea": {
                 "@type": "State",

@@ -9,7 +9,7 @@ At **Dhīmahi Technolabs**, we create **ROI-driven digital marketing strategies*
 - 📱 Social media is where attention lives — and where businesses grow.  
 - 📈 Data-driven campaigns deliver measurable results, not guesswork.  
 
-We help SMEs in Ahmedabad & Gandhinagar stand out online, build trust, and turn visibility into growth.  
+We help SMEs across India stand out online, build trust, and turn visibility into growth.  
 
 ---
 

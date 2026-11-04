@@ -4,7 +4,7 @@ Making technology accessible to SMEs across Gujarat for over 25 years. We bridge
 
 ## Our Mission
 
-To empower small and medium businesses in Ahmedabad & Gandhinagar and beyond with practical, affordable, and future-ready technology solutions that drive real business growth.
+To empower small and medium businesses across India and beyond with practical, affordable, and future-ready technology solutions that drive real business growth.
 
 **Our Vision:** To be Gujarat's most trusted IT consultancy, known for transforming SMEs into digitally empowered, future-ready businesses that compete confidently in the modern marketplace.
 

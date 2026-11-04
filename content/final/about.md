@@ -5,7 +5,7 @@ Our mission is to make AI, digital marketing, and smart IT accessible to SMEs ac
 ---
 
 ## 🌱 Our Story
-Every business today knows they “need digital,” but most SMEs in Ahmedabad & Gandhinagar face the same problem:  
+Every business today knows they “need digital,” but most SMEs across India face the same problem:  
 - Too many confusing tools.  
 - Too much jargon.  
 - Too few people they can trust.  

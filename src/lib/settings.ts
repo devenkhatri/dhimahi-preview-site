@@ -159,9 +159,9 @@ function validateAndEnhanceSettings(rawSettings: any): GeneralSettings {
   // Validate and build location settings with comprehensive validation
   const primaryLocation = rawSettings.location?.primaryLocation ||
     (() => {
-      settingsLogger.fallbackUsed('location.primaryLocation', rawSettings.location?.primaryLocation, 'Ahmedabad & Gandhinagar', 'Missing primary location');
+      settingsLogger.fallbackUsed('location.primaryLocation', rawSettings.location?.primaryLocation, 'Gujarat, India', 'Missing primary location');
       validationIssues++;
-      return 'Ahmedabad & Gandhinagar';
+      return 'Gujarat, India';
     })();
 
   let serviceAreas = rawSettings.location?.serviceAreas;
@@ -169,14 +169,14 @@ function validateAndEnhanceSettings(rawSettings: any): GeneralSettings {
     const areasValidation = validateStringArray(serviceAreas, 'location.serviceAreas', 1, 50);
     if (!areasValidation.isValid) {
       settingsLogger.validationFailure('location.serviceAreas', serviceAreas, areasValidation.error || 'Invalid service areas');
-      serviceAreas = ['Ahmedabad', 'Gandhinagar', 'Gujarat'];
+      serviceAreas = ['Gujarat', 'India'];
       validationIssues++;
     } else {
       serviceAreas = areasValidation.sanitized;
     }
   } else {
-    settingsLogger.fallbackUsed('location.serviceAreas', undefined, ['Ahmedabad', 'Gandhinagar', 'Gujarat'], 'Missing service areas');
-    serviceAreas = ['Ahmedabad', 'Gandhinagar', 'Gujarat'];
+    settingsLogger.fallbackUsed('location.serviceAreas', undefined, ['Gujarat', 'India'], 'Missing service areas');
+    serviceAreas = ['Gujarat', 'India'];
     validationIssues++;
   }
 
@@ -386,14 +386,14 @@ function getFallbackSettings(): GeneralSettings {
       tagline: 'Future-Ready IT Solutions',
       description: 'Transform your SME with AI automation, digital marketing, and smart IT strategy.',
       shortDescription: 'Transform your SME with AI automation, digital marketing, and smart IT strategy.',
-      mission: 'To empower small and medium businesses in Ahmedabad & Gandhinagar and beyond with practical, affordable, and future-ready technology solutions that drive real business growth.',
+      mission: 'To empower small and medium businesses across India and beyond with practical, affordable, and future-ready technology solutions that drive real business growth.',
       vision: 'To be Gujarat\'s most trusted IT consultancy, known for transforming SMEs into digitally empowered, future-ready businesses that compete confidently in the modern marketplace.',
       trustBadge: 'Gujarat\'s Preferred IT Partner',
       yearsOfExperience: 25
     },
     location: {
-      primaryLocation: 'Ahmedabad & Gandhinagar',
-      serviceAreas: ['Ahmedabad', 'Gandhinagar', 'Gujarat'],
+      primaryLocation: 'Gujarat, India',
+      serviceAreas: ['Gujarat', 'India'],
       fullAddress: 'Dhīmahi Technolabs\nGandhinagar, Gujarat, India'
     },
     contact: {
@@ -418,7 +418,7 @@ function getFallbackSettings(): GeneralSettings {
       website: 'https://www.dhimahitechnolabs.com'
     },
     seo: {
-      keywords: ['IT consulting', 'AI automation', 'digital marketing', 'application portfolio rationalisation', 'SME solutions', 'Gujarat', 'Ahmedabad', 'Gandhinagar'],
+      keywords: ['IT consulting', 'AI automation', 'digital marketing', 'application portfolio rationalisation', 'SME solutions', 'Gujarat'],
       targetAudience: 'Small and Medium Enterprises (SMEs)',
       primaryMarkets: ['Gujarat', 'India']
     },

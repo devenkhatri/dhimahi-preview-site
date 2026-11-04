@@ -8,7 +8,7 @@ client:
   name: Swad Restaurant Group
   industry: Food & Hospitality
   size: 50-100 employees
-  location: Ahmedabad & Gandhinagar
+  location: Gujarat
 projectType: Digital Marketing & Brand Development
 duration: 12 months
 teamSize: 4

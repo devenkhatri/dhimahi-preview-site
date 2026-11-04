@@ -217,7 +217,7 @@ export default function ConsultationBookingForm({
           options: [
             { value: "video", label: "Video call (Google Meet/Zoom)" },
             { value: "phone", label: "Phone call" },
-            { value: "in-person", label: "In-person (Ahmedabad/Gandhinagar)" }
+            { value: "in-person", label: "In-person (Gandhinagar, Gujarat)" }
           ]
         },
         {
