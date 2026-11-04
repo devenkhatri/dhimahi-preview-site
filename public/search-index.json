@@ -278,6 +278,24 @@
   },
   {
     "type": "case-study",
+    "title": "Metro Sports Arena — Edge-Native Venue Management & Multi-Channel Booking Platform",
+    "excerpt": "Engineered a high-performance edge-native booking and venue operations platform on Cloudflare Workers and Next.js 16, delivering atomic slot hold concurrency, automated Razorpay payments, and real-time B2B aggregator synchronization with KheloMore, Playo, and District.",
+    "href": "/portfolio/metro-sports-arena-platform",
+    "icon": "🏆",
+    "tags": [
+      "ai-automation",
+      "Edge E-Commerce & Multi-Channel Partner Integration",
+      "SportsTech & Venue Management",
+      "ai-automation",
+      "application-portfolio-rationalisation",
+      "case study",
+      "portfolio",
+      "project"
+    ],
+    "category": "ai-automation"
+  },
+  {
+    "type": "case-study",
     "title": "Application Portfolio Rationalisation for Regional Pharmaceutical Distributor",
     "excerpt": "Consolidated 14 overlapping applications into 6 integrated platforms, reducing annual IT spend by 35% and identifying 5 high-impact AI opportunities for a pharma distribution company.",
     "href": "/portfolio/pharma-distributor-portfolio-rationalisation",
@@ -329,6 +347,42 @@
       "project"
     ],
     "category": "digital-marketing"
+  },
+  {
+    "type": "case-study",
+    "title": "Social Channels Publisher — Autonomous Multi-Platform Content Distribution Engine",
+    "excerpt": "Architected an enterprise-grade full-stack Next.js and Rust-powered publishing engine that autonomously formats, rasterizes, and publishes multi-platform social media campaigns directly from Microsoft OneDrive to LinkedIn, YouTube, Instagram, Facebook, and Skool.",
+    "href": "/portfolio/social-channels-publisher",
+    "icon": "🏆",
+    "tags": [
+      "ai-automation",
+      "Cloud Storage Content Automation & Multi-Channel Publishing",
+      "MarTech & Content Operations",
+      "ai-automation",
+      "digital-marketing",
+      "case study",
+      "portfolio",
+      "project"
+    ],
+    "category": "ai-automation"
+  },
+  {
+    "type": "case-study",
+    "title": "Enterprise Identity Migration & Application Realignment for £15B UK Telecom Merger",
+    "excerpt": "Architected and shipped a zero-premium-license, event-driven migration engine on Microsoft 365 and Power Automate, eliminating 180+ manual operational steps, automating communications across 2,745+ identities, and orchestrating access realignment across ~300 business applications.",
+    "href": "/portfolio/telecom-identity-migration",
+    "icon": "🏆",
+    "tags": [
+      "application-portfolio-rationalisation",
+      "Enterprise Identity Migration & Application Realignment",
+      "Telecommunications & IAM",
+      "application-portfolio-rationalisation",
+      "ai-automation",
+      "case study",
+      "portfolio",
+      "project"
+    ],
+    "category": "application-portfolio-rationalisation"
   },
   {
     "type": "case-study",
