@@ -2,7 +2,7 @@
 title: "AI & Automation Consulting"
 icon: "🤖"
 excerpt: "AI adoption strategy, business process automation, chatbots, and data insights to transform your business operations."
-order: 3
+order: 2
 timeline: "2-12 weeks"
 startingPrice: "Starting from ₹20,000"
 serviceGuide: "/uploads/resources/Dhimahi - AI Implementation Guide for Small Businesses.pdf"

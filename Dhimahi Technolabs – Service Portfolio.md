@@ -9,40 +9,22 @@ Our mission is to **make technology and AI accessible** to businesses, guiding t
 
 ## Core Service Offerings  
 
-### 1. Web Development 🌐  
-- **Custom Website Design & Development** 🎨  
-  - Business websites, portfolios, corporate sites  
-  - Multi-location and multi-language support  
-- **E-commerce Solutions** 🛒  
-  - Shopify, WooCommerce, Magento, custom e-commerce builds  
-  - Integration with payment gateways & logistics  
-- **Content Management Systems (CMS)** ⚙️  
-  - WordPress, Drupal, Headless CMS  
-  - Custom theme & plugin/module development  
-- **Performance & SEO Optimization** ⚡  
-  - Speed improvements, responsive design, accessibility compliance  
+### 1. Application Portfolio Rationalisation 🎯
+- **Technology Landscape Assessment** 📊
+  - Complete application inventory and dependency mapping
+  - Cost analysis and usage analytics
+- **Cost Optimization Analysis** 💰
+  - License optimisation and consolidation opportunities
+  - Cloud migration analysis and vendor negotiation support
+- **AI Integration Opportunity Mapping** 🤖
+  - Process automation candidates and data-driven insights
+  - Quick-win identification for high-ROI AI initiatives
+- **Implementation & Migration Support** 🔄
+  - Phased roadmap and risk mitigation plan
 
 ---
 
-### 2. Digital Marketing 📢  
-- **Search Engine Optimization (SEO)** 🔍  
-  - On-page, off-page, technical SEO  
-  - Local SEO for regional business visibility  
-- **Social Media Marketing (SMM)** 📱  
-  - Facebook, Instagram, LinkedIn campaigns  
-  - Paid advertising and organic growth strategies  
-- **Pay-Per-Click Advertising (PPC)** 💰  
-  - Google Ads, Meta Ads, LinkedIn Ads  
-  - Conversion-focused ad strategies  
-- **Content Marketing** ✍️  
-  - Blog, video, and creative campaigns  
-  - Brand storytelling to build digital presence  
-- **Email Marketing & Automation** 📧  
-  - Campaign management, newsletters, CRM integration  
-
----
-
-### 3. AI & Automation Consulting 🤖  
+### 2. AI & Automation Consulting 🤖  
 - **AI Adoption Strategy** 🧭  
   - Roadmap for integrating AI in daily business processes  
   - Identifying use cases for automation and optimization  
@@ -55,6 +37,28 @@ Our mission is to **make technology and AI accessible** to businesses, guiding t
 - **Data Insights & Analytics** 📊  
   - AI-driven dashboards & predictive analytics  
   - Reporting automation for business decisions  
+
+---
+
+### 3. Headless CMS on Enterprise Cloud ☁️
+- **Headless CMS Architecture Design** 📐
+  - CMS platform evaluation (Contentful, Strapi, Sanity, Payload)
+  - Content model design and API-first strategy
+  - Multi-channel and multi-locale publishing
+- **Enterprise Cloud Deployment** 🌐
+  - AWS (ECS, RDS, CloudFront, S3, IAM)
+  - Microsoft Azure (App Service, Cosmos DB, Front Door)
+  - Google Cloud Platform (Cloud Run, Cloud SQL, Cloud CDN)
+- **DevOps & CI/CD Pipelines** 🔄
+  - Infrastructure-as-Code (Terraform, CloudFormation)
+  - Docker & Kubernetes deployments
+  - Automated build, test, and deploy pipelines
+- **CDN & Edge Performance** ⚡
+  - Global CDN setup and cache strategy
+  - Image optimisation and Core Web Vitals improvement
+- **Security, IAM & Compliance** 🔒
+  - Least-privilege IAM, encrypted storage, WAF rules
+  - ISO 27001, SOC 2, GDPR, and DPDP Act alignment
 
 ---
 

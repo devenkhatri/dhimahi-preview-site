@@ -6,7 +6,7 @@
 Transform Your Business with AI
 
 ### Subheadline
-**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.
+**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, headless cloud CMS, and smart IT strategy** — practical solutions that deliver real ROI.
 
 ### Trust Badge
 Gujarat's Preferred IT Partner
@@ -37,7 +37,7 @@ Gujarat's Preferred IT Partner
 Our Services
 
 ### Subtitle
-Helping SMEs across India grow with AI, digital marketing, and smart IT strategy.
+Helping SMEs across India grow with AI automation, headless cloud CMS, and smart IT strategy.
 
 ### Services Overview
 *Services are dynamically loaded from the services content files*

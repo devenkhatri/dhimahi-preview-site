@@ -268,11 +268,8 @@ export function generateBreadcrumbStructuredData(breadcrumbs: Array<{ name: stri
 export const defaultKeywords = [
   'IT consulting SME',
   'AI solutions Gujarat',
-  'digital marketing Ahmedabad',
   'business automation',
   'CRM implementation',
-  'website development',
-  'SEO services',
   'fractional CTO',
   'small business IT',
   'Gandhinagar IT services',
@@ -280,7 +277,13 @@ export const defaultKeywords = [
   'cloud migration',
   'cybersecurity',
   'data analytics',
-  'mobile app development',
+  'headless CMS',
+  'AWS content management',
+  'Azure CMS deployment',
+  'GCP headless CMS',
+  'enterprise cloud CMS',
+  'API-first content management',
+  'application portfolio rationalisation',
 ];
 
 // Persona-specific SEO utilities

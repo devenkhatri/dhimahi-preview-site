@@ -23,7 +23,7 @@ hero:
     primary: Book Your Free Consultation
     secondary: Explore Our Services
   subheadline: At **Dhīmahi** , we help small and medium businesses across India grow
-    with **AI solutions, digital marketing, and smart IT strategy** —
+    with **AI automation, headless cloud CMS, and smart IT strategy** —
     without enterprise complexity or cost -
     **We Turn Technology Into Your Growth Engine**
   floatingBadges:
@@ -42,8 +42,17 @@ hero:
 servicesOverview:
   title: Our Services
   description: "Helping SMEs across India grow with practical,
-    future-ready solutions in AI, digital marketing, and smart IT strategy. "
+    future-ready solutions in AI automation, headless cloud CMS, and smart IT strategy. "
   featuredServices:
+    - title: Application Portfolio Rationalisation
+      description: |-
+        Technology Landscape Assessment
+
+        Cost Optimization & Consolidation
+
+        AI Integration Opportunity Mapping
+      icon: compass
+      link: /services/application-portfolio-rationalisation
     - title: AI & Automation Consulting
       description: |-
         AI Adoption Strategy
@@ -55,26 +64,17 @@ servicesOverview:
         Data-Driven Insights
       icon: ai
       link: /services/ai-automation
-    - title: Digital Marketing
+    - title: Headless CMS on Enterprise Cloud
       description: |-
-        Search Engine Optimization (SEO)
+        AWS / Azure / GCP Deployments
 
-        Social Media Marketing (SMM)
+        API-First Content Delivery
 
-        Pay-Per-Click (PPC) Campaigns
+        CDN & Edge Caching Setup
 
-        Content Marketing
-      icon: growth
-      link: /services/digital-marketing
-    - title: Application Portfolio Rationalisation
-      description: |-
-        Technology Landscape Assessment
-
-        Cost Optimization & Consolidation
-
-        AI Integration Opportunity Mapping
-      icon: compass
-      link: /services/application-portfolio-rationalisation
+        DevOps & CI/CD Pipelines
+      icon: cloud
+      link: /services/headless-cms
 whyChooseUs:
   title: Why Choose Dhīmahi Technolabs?
   subtitle: With 25+ years of IT expertise, we help SMEs take smarter digital

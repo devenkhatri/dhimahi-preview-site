@@ -110,19 +110,19 @@ export function getDefaultMeta() {
 
   return {
     home: {
-      title: `${companyName} – Future-Ready IT Consulting for SMEs | AI Solutions & Digital Growth`,
-      description: "Transform your SME with AI solutions, digital marketing, and smart IT strategy. 25+ years experience helping Gujarat businesses grow. Free consultation available.",
+      title: `${companyName} – Future-Ready IT Consulting for SMEs | AI Solutions & Cloud CMS`,
+      description: "Transform your SME with AI automation, headless CMS on enterprise clouds (AWS, Azure, GCP), and smart IT strategy. 25+ years experience helping Gujarat businesses grow. Free consultation available.",
       keywords: [
         "IT consulting SME",
         "AI solutions Gujarat",
-        "digital marketing Ahmedabad",
         "business automation",
-        "CRM implementation",
-        "website development",
-        "SEO services",
+        "headless CMS AWS Azure GCP",
+        "enterprise cloud CMS",
+        "API-first content management",
         "fractional CTO",
         "small business IT",
-        "Gandhinagar IT services"
+        "Gandhinagar IT services",
+        "application portfolio rationalisation"
       ],
     },
     about: {
@@ -139,16 +139,17 @@ export function getDefaultMeta() {
       ],
     },
     services: {
-      title: `Services - ${companyName} | AI, Digital Marketing & Application Portfolio Rationalisation`,
-      description: "Professional IT services for SMEs: AI automation, digital marketing, web development, and business consulting. Serving businesses across Gujarat and India.",
+      title: `Services - ${companyName} | AI Automation, Headless CMS & Application Portfolio Rationalisation`,
+      description: "Professional IT services for SMEs: AI automation, headless CMS on enterprise clouds (AWS, Azure, GCP), and application portfolio rationalisation. Serving businesses across Gujarat and India.",
       path: "/services",
       keywords: [
         "IT services Gujarat",
         "AI automation services",
-        "digital marketing services",
-        "web development Ahmedabad",
-        "business consulting",
-        "CRM implementation"
+        "headless CMS AWS Azure GCP",
+        "enterprise cloud CMS",
+        "application portfolio rationalisation",
+        "business automation",
+        "IT consulting Ahmedabad"
       ],
     },
     consultation: {

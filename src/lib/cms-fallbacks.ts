@@ -39,7 +39,7 @@ export function getDefaultHomepageContent(): HomepageContent {
     },
     services: {
       title: "Our Services",
-      subtitle: "Helping SMEs across India grow with AI, digital marketing, and smart IT strategy."
+      subtitle: "Helping SMEs across India grow with AI automation, headless cloud CMS, and smart IT strategy."
     },
     whyChooseUs: {
       title: "Why Choose Dhīmahi Technolabs?",
