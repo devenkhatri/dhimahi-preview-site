@@ -4,7 +4,7 @@ icon: "☁️"
 excerpt: "Deploy, manage, and scale headless content management systems on enterprise clouds — AWS, Azure, GCP, and more — for blazing-fast, API-first digital experiences."
 order: 3
 timeline: "4-10 weeks"
-startingPrice: "Starting from ₹40,000"
+startingPrice: "₹40,000"
 serviceGuide: ""
 features:
   - "Headless CMS Architecture Design"
