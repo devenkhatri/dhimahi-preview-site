@@ -119,7 +119,7 @@ export function getHomepageContent(): HomepageContent {
   return {
     hero: {
       mainHeadline: "Transform Your Business with AI",
-      subheadline: "**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.",
+      subheadline: "**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, forward deployed engineers, headless cloud CMS, and smart IT strategy** — practical solutions that deliver real ROI.",
       trustBadge: "Gujarat's Preferred IT Partner",
       statistics: [
         { value: 25, suffix: "+", label: "Years Experience" },

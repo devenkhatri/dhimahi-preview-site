@@ -284,6 +284,10 @@ export const defaultKeywords = [
   'enterprise cloud CMS',
   'API-first content management',
   'application portfolio rationalisation',
+  'forward deployed engineer',
+  'forward deployed engineering India',
+  'embedded AI engineer',
+  'AI implementation partner',
 ];
 
 // Persona-specific SEO utilities

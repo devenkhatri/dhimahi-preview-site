@@ -84,6 +84,8 @@ export default function Footer() {
               <li><a href="/services/ai-automation" className="hover:text-white transition-colors">AI & Automation</a></li>
               <li><a href="/services/digital-marketing" className="hover:text-white transition-colors">Digital Marketing</a></li>
               <li><a href="/services/application-portfolio-rationalisation" className="hover:text-white transition-colors">Application Portfolio Rationalisation</a></li>
+              <li><a href="/services/headless-cms" className="hover:text-white transition-colors">Headless CMS on Cloud</a></li>
+              <li><a href="/services/forward-deployed-engineering" className="hover:text-white transition-colors">Forward Deployed Engineering</a></li>
             </ul>
           </div>
         </div>

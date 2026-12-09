@@ -42,6 +42,8 @@ const CONSULTATION_TYPES = [
   { value: "ai-automation", label: "AI & Automation" },
   { value: "digital-marketing", label: "Digital Marketing" },
   { value: "application-portfolio-rationalisation", label: "Application Portfolio Rationalisation" },
+  { value: "headless-cms", label: "Headless CMS on Enterprise Cloud" },
+  { value: "forward-deployed-engineering", label: "Forward Deployed Engineering" },
   { value: "fractional-cto", label: "Fractional CTO Services" },
 ];
 

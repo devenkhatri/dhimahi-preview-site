@@ -62,6 +62,22 @@ Our mission is to **make technology and AI accessible** to businesses, guiding t
 
 ---
 
+### 4. Forward Deployed Engineering (FDE) 🧑‍💻
+- **Embedded Engineer** 🤝
+  - A senior engineer joins your team and works on your real workflows, data and systems
+  - Remote-first with on-site visits across India
+- **Custom AI Agents & Automation** 🤖
+  - AI assistants, document processing and workflow automation built on your data
+  - RAG, tool use, evaluation and guardrails
+- **System Integration** 🔗
+  - CRM, ERP, accounting, WhatsApp, email and legacy systems
+- **Prototype to Production** 🚀
+  - Working prototype in days, hardened and deployed in weeks
+- **Enablement & Handover** 🎓
+  - Training, runbooks and clean ownership transfer
+
+---
+
 ## Why Businesses Choose Dhimahi Technolabs 🌟  
 - **Trusted Guidance** → 25+ years of IT expertise 👨‍💻  
 - **Future-Ready Approach** → Blending traditional business values with modern technology 🔮  

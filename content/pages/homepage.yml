@@ -23,7 +23,7 @@ hero:
     primary: Book Your Free Consultation
     secondary: Explore Our Services
   subheadline: At **Dhīmahi** , we help small and medium businesses across India grow
-    with **AI automation, headless cloud CMS, and smart IT strategy** —
+    with **AI automation, forward deployed engineers, headless cloud CMS, and smart IT strategy** —
     without enterprise complexity or cost -
     **We Turn Technology Into Your Growth Engine**
   floatingBadges:
@@ -53,6 +53,17 @@ servicesOverview:
         AI Integration Opportunity Mapping
       icon: compass
       link: /services/application-portfolio-rationalisation
+    - title: Forward Deployed Engineering
+      description: |-
+        Embedded Engineers on Your Team
+
+        AI Agents Built on Your Real Data
+
+        Integration with Existing Systems
+
+        Prototype to Production in Weeks
+      icon: ai
+      link: /services/forward-deployed-engineering
     - title: AI & Automation Consulting
       description: |-
         AI Adoption Strategy

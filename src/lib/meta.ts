@@ -111,7 +111,7 @@ export function getDefaultMeta() {
   return {
     home: {
       title: `${companyName} – Future-Ready IT Consulting for SMEs | AI Solutions & Cloud CMS`,
-      description: "Transform your SME with AI automation, headless CMS on enterprise clouds (AWS, Azure, GCP), and smart IT strategy. 25+ years experience helping Gujarat businesses grow. Free consultation available.",
+      description: "Transform your SME with AI automation, forward deployed engineers, headless CMS on enterprise clouds (AWS, Azure, GCP), and smart IT strategy. 25+ years experience helping Gujarat businesses grow. Free consultation available.",
       keywords: [
         "IT consulting SME",
         "AI solutions Gujarat",
@@ -122,7 +122,9 @@ export function getDefaultMeta() {
         "fractional CTO",
         "small business IT",
         "Gandhinagar IT services",
-        "application portfolio rationalisation"
+        "application portfolio rationalisation",
+        "forward deployed engineer",
+        "embedded AI engineering"
       ],
     },
     about: {
@@ -139,8 +141,8 @@ export function getDefaultMeta() {
       ],
     },
     services: {
-      title: `Services - ${companyName} | AI Automation, Headless CMS & Application Portfolio Rationalisation`,
-      description: "Professional IT services for SMEs: AI automation, headless CMS on enterprise clouds (AWS, Azure, GCP), and application portfolio rationalisation. Serving businesses across Gujarat and India.",
+      title: `Services - ${companyName} | AI Automation, Headless CMS, Forward Deployed Engineering & Application Portfolio Rationalisation`,
+      description: "Professional IT services for SMEs: AI automation, headless CMS on enterprise clouds (AWS, Azure, GCP), forward deployed engineering (embedded AI engineers), and application portfolio rationalisation. Serving businesses across Gujarat and India.",
       path: "/services",
       keywords: [
         "IT services Gujarat",
@@ -148,6 +150,9 @@ export function getDefaultMeta() {
         "headless CMS AWS Azure GCP",
         "enterprise cloud CMS",
         "application portfolio rationalisation",
+        "forward deployed engineer",
+        "forward deployed engineering services India",
+        "embedded AI engineer",
         "business automation",
         "IT consulting Ahmedabad"
       ],

@@ -35,17 +35,34 @@
   },
   {
     "type": "service",
-    "title": "Digital Marketing",
-    "excerpt": "Comprehensive digital marketing strategies including SEO, social media, PPC, and content marketing to grow your online presence.",
-    "href": "/services/digital-marketing",
-    "icon": "📢",
+    "title": "Forward Deployed Engineering (FDE)",
+    "excerpt": "Embed a senior engineer inside your team to turn AI and software into working, production-grade solutions on your real data, workflows and systems — not slide decks.",
+    "href": "/services/forward-deployed-engineering",
+    "icon": "🧑‍💻",
     "tags": [
-      "digital marketing",
-      "search engine optimization (seo)",
-      "social media marketing (smm)",
-      "pay-per-click advertising (ppc)",
-      "content marketing & email automation",
-      "local seo & google my business",
+      "forward deployed engineering (fde)",
+      "embedded forward deployed engineer",
+      "customer-site discovery & workflow mapping",
+      "custom ai agents & automation builds",
+      "integration with your existing systems",
+      "rapid prototyping to production",
+      "service",
+      "business solution"
+    ]
+  },
+  {
+    "type": "service",
+    "title": "Headless CMS on Enterprise Cloud",
+    "excerpt": "Deploy, manage, and scale headless content management systems on enterprise clouds — AWS, Azure, GCP, and more — for blazing-fast, API-first digital experiences.",
+    "href": "/services/headless-cms",
+    "icon": "☁️",
+    "tags": [
+      "headless cms on enterprise cloud",
+      "headless cms architecture design",
+      "aws / azure / gcp deployment",
+      "api-first content delivery",
+      "multi-channel content publishing",
+      "cdn & edge caching setup",
       "service",
       "business solution"
     ]

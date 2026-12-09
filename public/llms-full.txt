@@ -90,6 +90,32 @@ We help businesses audit and optimise their software landscape to reduce costs a
 - **Cost Optimisation & Consolidation**: Eliminate unused or overlapping tools to reduce IT spend.
 - **AI Integration Opportunity Mapping**: Identify where AI can replace or enhance existing applications.
 
+### Headless CMS on Enterprise Cloud
+URL: https://www.dhimahitechnolabs.com/services/headless-cms
+
+We design, deploy and manage headless content management systems on enterprise clouds (AWS, Azure, GCP). Timeline: 4-10 weeks. Starting from ₹40,000.
+
+- **Headless CMS Architecture Design**: Platform selection (Contentful, Strapi, Sanity, Payload), content modelling and API-first strategy.
+- **Enterprise Cloud Deployment**: High-availability deployments on AWS, Azure or GCP.
+- **DevOps & CI/CD Pipelines**: Infrastructure-as-code, containers and automated releases.
+- **CDN & Edge Performance**: Global caching and Core Web Vitals improvement.
+- **Security, IAM & Compliance**: Least-privilege access, encryption, ISO 27001 / SOC 2 / GDPR / DPDP alignment.
+
+### Forward Deployed Engineering (FDE)
+URL: https://www.dhimahitechnolabs.com/services/forward-deployed-engineering
+
+A Forward Deployed Engineer is a senior software engineer embedded directly with the customer, working on their real data, workflows and systems to turn AI and software into working production solutions. The model was popularised by Palantir and is now common across the AI industry. Dhīmahi offers it to Indian SMEs and mid-sized businesses. Timeline: 4-12 weeks, or monthly retainer. Starting from ₹60,000 per month.
+
+- **Embedded Engineer**: Works inside your team, remote-first with on-site visits across India.
+- **Custom AI Agents & Automation**: Assistants, document processing and workflow automation built on your own data, with evaluation and guardrails.
+- **System Integration**: Connect CRM, ERP, accounting, WhatsApp, email and legacy systems.
+- **Prototype to Production**: Working prototype on real data within days; hardened, deployed and handed over in weeks.
+- **Enablement & Handover**: Training, runbooks and full ownership transfer to your team.
+
+Process: 1) Embed & Discover, 2) Prototype on Real Data, 3) Build & Integrate, 4) Deploy & Enable, 5) Measure & Improve.
+
+How it differs: consultants deliver recommendations and vendors deliver generic products; a Forward Deployed Engineer is accountable for a working outcome on your systems.
+
 ---
 
 ## About Dhīmahi Technolabs
@@ -151,6 +177,8 @@ Describe your project and receive a tailored, transparent quote. We work with SM
 - https://www.dhimahitechnolabs.com/services/ai-automation
 - https://www.dhimahitechnolabs.com/services/digital-marketing
 - https://www.dhimahitechnolabs.com/services/application-portfolio-rationalisation
+- https://www.dhimahitechnolabs.com/services/headless-cms
+- https://www.dhimahitechnolabs.com/services/forward-deployed-engineering
 - https://www.dhimahitechnolabs.com/portfolio
 - https://www.dhimahitechnolabs.com/insights
 - https://www.dhimahitechnolabs.com/about

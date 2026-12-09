@@ -1,6 +1,6 @@
 # Dhīmahi Technolabs – LLMs.txt
 
-> Dhīmahi Technolabs is a Gujarat-based IT consultancy with 25+ years of experience, helping small and medium enterprises (SMEs) across India grow with practical AI automation, digital marketing, and smart IT strategy — without enterprise complexity or cost.
+> Dhīmahi Technolabs is a Gujarat-based IT consultancy with 25+ years of experience, helping small and medium enterprises (SMEs) across India grow with practical AI automation, headless cloud CMS, forward deployed engineering, and smart IT strategy — without enterprise complexity or cost.
 
 ## Company
 
@@ -17,6 +17,8 @@
 - [AI & Automation Consulting](https://www.dhimahitechnolabs.com/services/ai-automation): AI adoption strategy, business process automation, chatbots & virtual assistants, data-driven insights.
 - [Digital Marketing](https://www.dhimahitechnolabs.com/services/digital-marketing): SEO, social media marketing, PPC campaigns, content marketing.
 - [Application Portfolio Rationalisation](https://www.dhimahitechnolabs.com/services/application-portfolio-rationalisation): Technology landscape assessment, cost optimisation, AI integration opportunity mapping.
+- [Headless CMS on Enterprise Cloud](https://www.dhimahitechnolabs.com/services/headless-cms): Headless CMS architecture and deployment on AWS, Azure and GCP with API-first delivery, CDN, CI/CD and security.
+- [Forward Deployed Engineering (FDE)](https://www.dhimahitechnolabs.com/services/forward-deployed-engineering): Senior engineers embedded in your team to build and deploy AI agents, automations and integrations on your real data and systems, from prototype to production. Starting from ₹60,000/month.
 
 ## Key Pages
 

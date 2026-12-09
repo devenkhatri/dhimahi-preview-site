@@ -14,7 +14,7 @@ export function getDefaultHomepageContent(): HomepageContent {
   return {
     hero: {
       mainHeadline: "Transform Your Business with AI",
-      subheadline: "**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, digital marketing, and smart IT strategy** — practical solutions that deliver real ROI.",
+      subheadline: "**Dhīmahi Technolabs** helps SMEs across India grow with **AI automation, forward deployed engineers, headless cloud CMS, and smart IT strategy** — practical solutions that deliver real ROI.",
       trustBadge: "Gujarat's Preferred IT Partner",
       statistics: [
         { value: 25, suffix: "+", label: "Years Experience" },
@@ -178,7 +178,7 @@ export function getDefaultServiceMeta(): ServiceMeta[] {
       title: "Digital Marketing",
       icon: "📈",
       excerpt: "Data-driven digital marketing strategies to grow your online presence and generate leads.",
-      order: 2,
+      order: 4,
       features: [
         "SEO & Local SEO",
         "Google Ads Management",
@@ -200,6 +200,20 @@ export function getDefaultServiceMeta(): ServiceMeta[] {
         "Workflow Optimization"
       ],
       timeline: "1-4 weeks"
+    },
+    {
+      slug: "forward-deployed-engineering",
+      title: "Forward Deployed Engineering (FDE)",
+      icon: "🧑‍💻",
+      excerpt: "Embed a senior engineer in your team to turn AI and software into working, production-grade solutions on your real data and systems.",
+      order: 2,
+      features: [
+        "Embedded Engineer",
+        "Custom AI Agents",
+        "System Integration",
+        "Prototype to Production"
+      ],
+      timeline: "4-12 weeks"
     }
   ];
 }
@@ -274,7 +288,7 @@ export function getDefaultServiceData(slug: string): ServiceData {
       title: "Digital Marketing",
       icon: "📈",
       excerpt: "Data-driven digital marketing strategies to grow your online presence and generate leads.",
-      order: 2,
+      order: 4,
       features: [
         "SEO & Local SEO",
         "Google Ads Management",
