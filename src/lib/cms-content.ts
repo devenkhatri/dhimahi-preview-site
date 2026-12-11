@@ -625,6 +625,11 @@ export function getCMSAboutContent(): AboutContent {
         story: data.ceo.story || 'Our founding story',
         linkedinUrl: data.ceo.linkedinUrl
       } : undefined,
+      certifications: data?.certifications?.items?.length ? {
+        title: data.certifications.title || 'Certifications & Credentials',
+        intro: data.certifications.intro || '',
+        items: data.certifications.items
+      } : undefined,
       team: (data?.team || []).map((member: any) => ({
         name: member?.name || 'Team Member',
         role: member?.role || 'Professional',

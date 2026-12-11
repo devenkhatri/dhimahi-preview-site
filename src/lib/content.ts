@@ -61,7 +61,24 @@ export interface HomepageContent {
   };
 }
 
+export interface Credential {
+  name: string;
+  issuer: string;
+  /** What the issuer calls it, e.g. 'Certification' or 'Training badge' */
+  type: string;
+  /** YYYY-MM-DD */
+  issued: string;
+  summary: string;
+  image?: string;
+  verifyUrl: string;
+}
+
 export interface AboutContent {
+  certifications?: {
+    title: string;
+    intro: string;
+    items: Credential[];
+  };
   title: string;
   subtitle: string;
   subIntroduction?: string;

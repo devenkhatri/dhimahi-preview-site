@@ -1475,6 +1475,26 @@ collections:
                 pattern:
                   - ^https://linkedin\.com/.*
                   - Must be a valid LinkedIn URL
+          - label: "Certifications & Credentials"
+            name: "certifications"
+            widget: "object"
+            required: false
+            collapsed: true
+            fields:
+              - { label: "Section Title", name: "title", widget: "string" }
+              - { label: "Intro", name: "intro", widget: "text" }
+              - label: "Credentials"
+                name: "items"
+                widget: "list"
+                summary: "{{fields.name}} - {{fields.issuer}}"
+                fields:
+                  - { label: "Name", name: "name", widget: "string" }
+                  - { label: "Issuer", name: "issuer", widget: "string" }
+                  - { label: "Type", name: "type", widget: "select", options: ["Certification", "Training badge"] }
+                  - { label: "Issued (YYYY-MM-DD)", name: "issued", widget: "string", pattern: ['^\d{4}-\d{2}-\d{2}$', "Use YYYY-MM-DD"] }
+                  - { label: "Summary", name: "summary", widget: "text" }
+                  - { label: "Badge Image", name: "image", widget: "image", required: false, media_folder: "/public/uploads/certifications", public_folder: "/uploads/certifications" }
+                  - { label: "Verification URL", name: "verifyUrl", widget: "string", pattern: ['^https://', "Must be an https URL"] }
           - label: Team Members
             name: team
             widget: list
